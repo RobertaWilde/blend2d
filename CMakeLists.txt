@@ -83,6 +83,8 @@ set(BLEND2D_SRC_LIST
   blend2d/core/api-impl.h
   blend2d/core/api-internal_p.h
   blend2d/core/api-nocxx.cpp
+  blend2d/core/atlas.h
+  blend2d/core/atlas_test.cpp
   blend2d/core/array.cpp
   blend2d/core/array_test.cpp
   blend2d/core/array.h
